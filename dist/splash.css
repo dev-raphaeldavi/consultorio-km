@@ -20,3 +20,5 @@
 @keyframes km-orbit{to{transform:rotate(360deg)}}
 @keyframes km-progress{0%{transform:translateX(-110%)}100%{transform:translateX(340%)}}
 @media(prefers-reduced-motion:reduce){.km-splash-content,.km-splash-logo,.km-splash-orbit,.km-splash-logo:after,.km-splash-progress span{animation:none}.km-splash-logo:after{display:none}.km-splash-progress span{width:100%}}
+.km-splash .km-splash-emblem{margin:0 auto}
+.km-splash:before,.km-splash:after{display:none}
