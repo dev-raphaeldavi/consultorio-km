@@ -1,0 +1,22 @@
+.km-splash{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#fff 0%,#fcf8f4 48%,#f4e8de 100%);color:#294956;text-align:center;padding:48px 24px;box-sizing:border-box}
+.km-splash:before,.km-splash:after{content:"";position:absolute;z-index:-1;border:1px solid #c99c7920;border-radius:50%;width:650px;height:650px;left:50%;top:44%;transform:translate(-50%,-50%);pointer-events:none}
+.km-splash:after{width:820px;height:820px;border-color:#c99c7912}
+.km-splash-content{animation:km-reveal .65s ease-out both}.km-splash-emblem{position:relative;width:164px;height:164px;display:grid;place-items:center;margin:0 auto 32px}
+.km-splash-logo{width:100px;height:100px;border-radius:20px;overflow:hidden;box-shadow:0 18px 42px #9d6e4724;animation:km-float 3s ease-in-out infinite;position:relative}
+.km-splash-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.km-splash-logo:after{content:"";position:absolute;inset:-60% -120%;background:linear-gradient(110deg,transparent 42%,#ffffff90 50%,transparent 58%);animation:km-shimmer 3.6s ease-in-out infinite}
+.km-splash-orbit{position:absolute;inset:0;border:1px solid #ccaa8e40;border-top-color:#b78061;border-right-color:#b7806180;border-radius:50%;animation:km-orbit 6s linear infinite}
+.km-splash-orbit:after{content:"";position:absolute;top:17px;right:19px;width:6px;height:6px;border-radius:50%;background:#b78061;box-shadow:0 0 14px #b7806150}
+.km-splash-eyebrow{font-size:11px;font-weight:600;letter-spacing:5px;margin:0 0 12px!important;color:#8b6d58}
+.km-splash h1{font:normal clamp(25px,5vw,36px)/1.3 Georgia,serif;letter-spacing:3px;margin:0}
+.km-splash-rule{display:block;width:36px;height:1px;background:#b78061;margin:23px auto}
+.km-splash-message{font-size:14px;line-height:1.6;color:#607780;margin:0 0 22px}
+.km-splash-progress{width:116px;height:3px;border-radius:4px;background:#e7dcd2;overflow:hidden;margin:auto}
+.km-splash-progress span{display:block;width:45%;height:100%;border-radius:4px;background:#b78061;animation:km-progress 1.7s ease-in-out infinite}
+.km-splash-signature{position:absolute;bottom:28px;left:20px;right:20px;font:italic 14px Georgia,serif;color:#8b7d71}
+@keyframes km-reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes km-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes km-shimmer{0%,25%{transform:translateX(-40%)}75%,100%{transform:translateX(40%)}}
+@keyframes km-orbit{to{transform:rotate(360deg)}}
+@keyframes km-progress{0%{transform:translateX(-110%)}100%{transform:translateX(340%)}}
+@media(prefers-reduced-motion:reduce){.km-splash-content,.km-splash-logo,.km-splash-orbit,.km-splash-logo:after,.km-splash-progress span{animation:none}.km-splash-logo:after{display:none}.km-splash-progress span{width:100%}}
